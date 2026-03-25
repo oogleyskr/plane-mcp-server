@@ -1,6 +1,6 @@
 # Plane MCP Server + GitHub Sync
 
-MCP (Model Context Protocol) server for Plane project management and bidirectional GitHub↔Plane synchronization. Part of the ClaudPlane ecosystem.
+MCP (Model Context Protocol) server for Plane project management and bidirectional GitHub↔Plane synchronization. Part of the ClaudePlane ecosystem.
 
 ## Components
 
@@ -62,9 +62,9 @@ node /home/ubuntu/plane-mcp-server/index.mjs
 node /home/ubuntu/plane-mcp-server/github-plane-webhook.mjs
 ```
 
-## Integration with ClaudPlane
+## Integration with ClaudePlane
 
-This server is designed to work with [ClaudPlane](https://github.com/oogleyskr/ClaudPlane), a fork of Plane with:
+This server is designed to work with [ClaudePlane](https://github.com/oogleyskr/ClaudePlane), a fork of Plane with:
 - Claude Max OAuth integration (no API key needed)
 - Custom LLM endpoint support (vLLM, SGLang, Ollama)
 - Updated Claude model list (4.5/4.6 family)
